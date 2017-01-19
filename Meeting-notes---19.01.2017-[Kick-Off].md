@@ -2,6 +2,8 @@
  
 ## Current Status
 * Even and Pavithra are doing transformations and a parser
+
+## Talked ideas
 * Ken: Suggest to split features into tasks, to avoid collisions
 * Even: Suggest to have sprints. Concern about slowliness
 * Ken: I've worked so far: Monday standUps, have a Kanban board, and update it. End of the week, have a retrospective
