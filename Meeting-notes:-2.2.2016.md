@@ -1,0 +1,44 @@
+* Agree on file naming convention
+ * **decision**: Inherit convention from webpack
+* Enhance ESLint config. Decide over a preset.
+ * **decision**: Webpack-contrib team is working on a shareable config. We will wait for it.
+* If we use Functional Programming: lodash? Ramda? Underscore? Immutable?.
+ * **decision**: If we need a lib, we use lodash, otherwise we keep  native JS
+* Define acceptance criteria for PRs.
+ - Tested: Add codecov to get it automated
+ - Coverage
+ - Have at least one assignee for a PR. No self merges.
+ - Documented
+ - Code style followed
+ * **decision**: We should start applying this as soon as we can.
+* Use ES2015 only?.
+ * **decision**: The code should run on node v4>. We don't want to transpile.
+* Add jsDocs for functions right after writing them.
+ * **decision**:  For don't do it, for more "stable" parts we do it.
+* How do we consume code from webpack (validation, schema)? How is going to integrate the cli with webpack? How will the be binded together?.
+ * **decision**: Open a discussion ticket in github
+* Define folder structure. Something like the example below.
+ * **decision**: Open a discussion ticket in github
+
+```
+/
+|- migrate: JS->AST->JS
+|-- ...
+|- transformations
+|-- loaders
+|-- utils
+|-- ...
+|- init: Inquirer + AST -> JS
+|-- basicSetup (entry, output, loaders: css, scss, less, etc)
+|-- FrameworksSetup
+|-- environmentSetup (prod/dev)
+|-- ...
+|- parser: JS<->AST
+|- validation (for init and migrate)
+|-- ...
+|- schema
+|- compiler (functionality of webpack cli)
+|-- ...
+|- utils
+|-- ...
+```
