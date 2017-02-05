@@ -12,7 +12,7 @@
  - Code style followed
  * **decision**: We should start applying this as soon as we can.
 * Use ES2015 only?.
- * **decision**: The code should run on node v4>. We don't want to add an extra step of transpilation.
+ * **decision**: The code should run on node v4>. We don't want to add an extra step of transpilation. Engine enforcing and checking done in [PR #46](https://github.com/webpack/webpack-cli/pull/46)
 * Add jsDocs for functions right after writing them.
  * **decision**: We will add it right away, unless we are adding a feature that is changing a lot.
 * How do we consume code from webpack (validation, schema)? How is going to integrate the cli with webpack? How will the be binded together?.
