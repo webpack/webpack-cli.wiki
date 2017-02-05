@@ -12,9 +12,9 @@
  - Code style followed
  * **decision**: We should start applying this as soon as we can.
 * Use ES2015 only?.
- * **decision**: The code should run on node v4>. We don't want to transpile.
+ * **decision**: The code should run on node v4>. We don't want to add an extra step of transpilation.
 * Add jsDocs for functions right after writing them.
- * **decision**:  For don't do it, for more "stable" parts we do it.
+ * **decision**: We will add it right away, unless we are adding a feature that is changing a lot.
 * How do we consume code from webpack (validation, schema)? How is going to integrate the cli with webpack? How will the be binded together?.
  * **decision**: Open a discussion ticket in github
 * Define folder structure. Something like the example below.
