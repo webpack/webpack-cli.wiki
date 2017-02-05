@@ -79,7 +79,7 @@ GoalL Get user's answers, read predefined ASTs for settings, write JS
                                 |                                                                                                 |
                                 +-------------------------------------------------------------------------------------------------+
 ```
-
+Source of diagram: http://asciiflow.com/#0B0GSsVdGpyRiVFE2c1dqSjZiYUk
 
 
 # Feedback from users
