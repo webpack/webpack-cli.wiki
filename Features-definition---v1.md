@@ -30,7 +30,7 @@ Goal: Have a defined schema for webpack 1 and 2, that allows the init and migrat
 * Define schema for config settings to be used in init
 
 # Init
-GoalL Get user's answers, read predefined ASTs for settings, write JS
+Goal: Get user's answers, read predefined ASTs for settings, write JS
 
 ## Next steps
 * [Non-Coding] Define best practices for setups
