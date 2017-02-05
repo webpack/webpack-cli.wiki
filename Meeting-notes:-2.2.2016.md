@@ -1,5 +1,5 @@
 * Agree on file naming convention
- * **decision**: Inherit convention from webpack
+ * **decision**: Inherit convention from webpack: Camel Case, unless you're writing a class, in which case, the first letter is upper case.
 * Enhance ESLint config. Decide over a preset.
  * **decision**: Webpack-contrib team is working on a shareable config. We will wait for it.
 * If we use Functional Programming: lodash? Ramda? Underscore? Immutable?.
