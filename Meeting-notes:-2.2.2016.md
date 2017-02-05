@@ -18,7 +18,7 @@
 * How do we consume code from webpack (validation, schema)? How is going to integrate the cli with webpack? How will the be binded together?.
  * **decision**: Open a discussion ticket in github
 * Define folder structure. Something like the example below.
- * **decision**: Open a discussion ticket in github
+ * **decision**: Open a discussion ticket in github. Issue: [#52](https://github.com/webpack/webpack-cli/issues/52)
 
 ```
 /
