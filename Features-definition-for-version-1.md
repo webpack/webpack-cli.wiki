@@ -42,3 +42,23 @@ GoalL Get user's answers, read predefined ASTs for settings, write JS
 
 # Testing
 * Write tests for current existing code.
+
+# Feedback from users
+
+https://github.com/webpack/webpack-cli/issues/38
+
+> "it were good when you can summarize the effective used configuration in a human readable manner."
+
+* **Action:** Request the user for more information to understand what he meant
+
+> "Some configuration keys in the webpack config are only for CLI. Like devServer, stats etc. This can be really confusing to. Maybe this could be a documentation improvement."
+
+* **Action:** Read and understand this better. How the new cli will affect the webpack settings? Does it make sense to place the CLI settings of the config in a separate key?
+
+> "The native webpack CLI command should really implement a way to output how much time the different loaders/plugins/resolvers have consumed This is fundamental to understand, especially before you can find bottlenecks and build up a good and fast development environment."
+
+* **Action:** Plan for a milestone.
+
+## Most requested feature:
+* cli-doctor: Add a help cli that explains in user language what each stuff is doing. 
+* >"You should use this if... and ... and ... - not use this if...". "
