@@ -16,7 +16,7 @@
 * Add jsDocs for functions right after writing them.
  * **decision**: We will add it right away, unless we are adding a feature that is changing a lot.
 * How do we consume code from webpack (validation, schema)? How is going to integrate the cli with webpack? How will the be binded together?.
- * **decision**: Open a discussion ticket in github
+ * **decision**: Open a discussion ticket in github. Issue: [#53](https://github.com/webpack/webpack-cli/issues/53)
 * Define folder structure. Something like the example below.
  * **decision**: Open a discussion ticket in github. Issue: [#52](https://github.com/webpack/webpack-cli/issues/52)
 
