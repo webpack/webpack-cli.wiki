@@ -28,4 +28,32 @@ The main intent for the `init` feature is to allow authors to create flexible we
 
 </hr>
  
-###### This is the the overview of the `init` feature, divided into what it roughly looks like. We will now go into how each major component is built up. 
+###### This is the the overview of the `init` feature, divided into what it roughly looks like. We will now go into how each major component is built up.
+
+### Initialize
+
+This module is under `lib/initialize.js`. It's our starting module. The module reads of if we should only go for a basic prompt with our predefined Inquirer questions, or go to a package and find the questions there. If it doesn't find any packages supplied as arguments, such as `webpack-cli --init webpack-addons-ylvis`, it will assume there is packages and run the parser module after validating the packages. 
+
+### npmPackagesExists
+
+Checks if a given package is prefixed right and in the correct format. If everything is OK, it will go to `lib/utils/resolve-packages` and install it. Assuming the package is installed and ready to be handled by our parser, it finds the module and sends it to our most important component, the parser.
+
+### Parser
+
+The parser is our overhead module for handling an addon. It makes sure to exit when we've recursed through all the packages and it will then output a webpack configuration file after the recursion is done. Along with this, `inquirer-prompt.js` is circular. It's circular because we need to add the questions to our scaffolding application gradually. This is not optimal, as the parser is rerun until there's no more questions to be asked. If we supply the parser with `opts`, it will return a webpack configuration after the inquirer instance is done. If there's no options supplied, we assume we need to resolve another package. Multiple packages are not yet supported, look at the end of the page for more information about that. 
+
+### Resolve Transform
+
+This module gets called if the parser finds out there's another package to pull questions out of. In the parser right now, we are outputting the configuration file right after it finds out our `WebpackOptions` have been populated.
+
+### ValidateOptions
+
+This module should not validate all our options, only those of which have a path they need to resolve to. In the future, this will be moved to the transformations folder, as it's more of a custom functionality, than a general one. 
+
+</hr>
+
+## Future
+
+
+
+ 
