@@ -54,6 +54,29 @@ This module should not validate all our options, only those of which have a path
 
 ## Future
 
+##### There's still work left for `-init`.
+
+* Allow multiple packages
+ - This is being done by adding a `if` statement in parser, that looks like this:
+ ```js
+ if(pkg && opts) {/* we still got packages left, but we've done some work already */ }
+ ```
+* Add Transformation Rules
+ - We need to add transformation rules, so we can make a webpack configuration file that matches what we get
+   from our populated `webpackOptions`(happends in `parser` after an inquirer prompt)
+* Support Webpack-Chain
+ - This is a nitty library from [Mozilla](https://github.com/mozilla-rpweb/webpack-chain)
+ - We plan to attach our AST transformations to this, making our work easier
+* Merge Packages before running Parser
+ - This allows us to save some execution time and gain some performance boosts
+ - Should be done by creating respective folders and modules, hooking them up together
+* Support custom Webpack-Addons Variables
+ - One concern, is that users want to have their own variables for an inquirer question. Right now, we are       expecting the question type in inquirer to be something like `entry` or `output`, so we know what to do. What if the user wants to edit something else than these?
+* Run Parser in Paralell 
+ - Doing this helps us gain performance. If we can't merge some packages, we should switch to this behaviour.  
+
+* Define Scope of Webpack-Addons
+ - Discussion in [this thread](https://github.com/webpack/webpack-cli/issues/42)
 
 
  
