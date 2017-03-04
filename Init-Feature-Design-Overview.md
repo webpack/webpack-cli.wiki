@@ -73,7 +73,10 @@ This module should not validate all our options, only those of which have a path
 * Support custom Webpack-Addons Variables
  - One concern, is that users want to have their own variables for an inquirer question. Right now, we are       expecting the question type in inquirer to be something like `entry` or `output`, so we know what to do. What if the user wants to edit something else than these?
 * Run Parser in Paralell 
- - Doing this helps us gain performance. If we can't merge some packages, we should switch to this behaviour.  
+ - Doing this helps us gain performance. If we can't merge some packages, we should switch to this behaviour.  If we install packages, that should be done in parallel with each other, or similar.
+
+* Cache Packages
+ - If we cache already installed packages, we can shorten the time it takes to run `--init`  
 
 * Define Scope of Webpack-Addons
  - Discussion in [this thread](https://github.com/webpack/webpack-cli/issues/42)
