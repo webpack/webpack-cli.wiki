@@ -7,7 +7,7 @@
 1. [Summary](#summary)
 2. [Goals](#goals)
 3. [Architecture](#architecture)
-5. [Webpack-Addons]()
+5. [Webpack-Addons](#webpack-addons-package)
 6. [Webpack-Addons-Package]()
 7. [Future](#future)
 
@@ -54,6 +54,16 @@ This module should not validate all our options, only those of which have a path
 
 This is under `lib/parser/utils`. It will throw an error if something is wrong with our generated configuration file. Useful for making sure our created webpack configuration file is indeed valid.
 
+</hr>
+
+## Webpack-Addons
+
+- TODO
+</hr>
+
+## Webpack-Addons-Package
+
+- TODO
 </hr>
 
 ## Future
