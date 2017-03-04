@@ -4,8 +4,8 @@
 
 -----------
 
-1. [Summary](#Summary)
-2. [Goals](#Goals)
+1. [Summary](#summary)
+2. [Goals](#goals)
 3. [Architecture]()
 4. [Underlying Logic]()
 5. [Webpack-Addons]()
