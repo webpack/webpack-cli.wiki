@@ -50,6 +50,10 @@ This module gets called if the parser finds out there's another package to pull 
 
 This module should not validate all our options, only those of which have a path they need to resolve to. In the future, this will be moved to the transformations folder, as it's more of a custom functionality, than a general one. It should also be renamed to `ValidateOptionPaths`
 
+### WebpackOptionValidation
+
+This is under `lib/parser/utils`. It will throw an error if something is wrong with our generated configuration file. Useful for making sure our created webpack configuration file is indeed valid.
+
 </hr>
 
 ## Future
