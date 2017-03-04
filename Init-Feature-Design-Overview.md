@@ -7,8 +7,8 @@
 1. [Summary](#summary)
 2. [Goals](#goals)
 3. [Architecture](#architecture)
-5. [Webpack-Addons](#webpack-addons-package)
-6. [Webpack-Addons-Package]()
+5. [Webpack-Addons](#webpack-addons)
+6. [Webpack-Addons-Package](#webpack-addons-package)
 7. [Future](#future)
 
 ---------
