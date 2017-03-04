@@ -23,3 +23,10 @@ Creating a webpack configuration is hard. Boilerplates are often used to simplif
 
 The main intent for the `init` feature is to allow authors to create flexible webpack configuration files. Complex or not, the process of initiating a package should be a fluid process. This is why we chose to use [Inquirer](https://github.com/SBoudrias/Inquirer.js) that makes the process a better experience for beginners. For the more agile developers, we are later planning to let users skip the inquirer process if wanted. 
 
+## Architecture
+
+[![webpack-init.png](https://s22.postimg.org/ez381oklt/webpack_init.png)](https://postimg.org/image/nhco60r4d/)
+
+</hr>
+ 
+###### This is the the overview of the `init` feature, divided into what it roughly looks like. We will now go into how each major component is built up. 
