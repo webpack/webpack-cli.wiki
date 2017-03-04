@@ -6,8 +6,7 @@
 
 1. [Summary](#summary)
 2. [Goals](#goals)
-3. [Architecture]()
-4. [Underlying Logic]()
+3. [Architecture](#architecture)
 5. [Webpack-Addons]()
 6. [Webpack-Addons-Package]()
 7. [Future]()
