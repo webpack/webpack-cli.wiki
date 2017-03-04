@@ -4,12 +4,22 @@
 
 -----------
 
-1. [Summary]()
-2. [Goals]()
+1. [Summary](#Summary)
+2. [Goals](#Goals)
 3. [Architecture]()
 4. [Underlying Logic]()
 5. [Webpack-Addons]()
 6. [Webpack-Addons-Package]()
 7. [Future]()
 
-</hr>
+---------
+## Summary
+
+This is the design overview for the `webpack --init` feature. It will provide with everything you need to know about how this feature is built up. 
+
+## Goals
+
+Creating a webpack configuration is hard. Boilerplates are often used to simplify workflows. The `init` feature aims to assist users to create new boilerplates easily. These boilerplates would then be used to start a project without having to hazzle with a brand new webpack configuration file. Default behaviour of creating a new project using the `init` feature is to get an Inquirer prompt with questions added through an addon, with prefix `webpack-addons`. A valid command would be `webpack-cli --init webpack-addons-ylvis`. The goal of having users create an addon that will determine the configuration file is to allow flexibility of how the configuration file is built up. 
+
+The main intent for the `init` feature is to allow authors to create flexible webpack configuration files. Complex or not, the process of initiating a package should be a fluid process. This is why we chose to use [Inquirer](https://github.com/SBoudrias/Inquirer.js) that makes the process a better experience for beginners. For the more agile developers, we are later planning to let users skip the inquirer process if wanted. 
+
