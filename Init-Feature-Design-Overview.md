@@ -74,7 +74,7 @@ The great thing about this approach, is that `webpackOptions` gets gradually pop
    - Initiating with multiple `addons` is slow
    - Unneeded work is done by the parser
 
----------
+</hr>
 
 ### npmPackagesExists
 
@@ -87,7 +87,7 @@ The great thing about this approach, is that `webpackOptions` gets gradually pop
 
 Checks if a given package is prefixed right and in the correct format. If everything is OK, it will go to `lib/utils/resolve-packages` and install it. Assuming the package is installed and ready to be handled by our parser, it finds the module and sends it to our most important component, the parser.
 
---------
+</hr>
 
 ### Parser
 
@@ -100,7 +100,8 @@ Checks if a given package is prefixed right and in the correct format. If everyt
 
 The parser is our overhead module for handling an addon. It makes sure to exit when we've recursed through all the packages and it will then output a webpack configuration file after the recursion is done. Along with this, `inquirer-prompt.js` is circular. It's circular because we need to add the questions to our scaffolding application gradually. This is not optimal, as the parser is rerun until there's no more questions to be asked. If we supply the parser with `opts`, it will return a webpack configuration after the inquirer instance is done. If there's no options supplied, we assume we need to resolve another package. Multiple packages are not yet supported, look at the end of the page for more information about that. 
 
-----------
+</hr>
+
 ### Resolve Transform
 
 --------
@@ -112,7 +113,7 @@ The parser is our overhead module for handling an addon. It makes sure to exit w
 
 This module gets called if the parser finds out there's another package to pull questions out of. In the parser right now, we are outputting the configuration file right after it finds out our `WebpackOptions` have been populated.
 
----------
+</hr>
 
 ### ValidateOptions
 
@@ -125,7 +126,7 @@ This module gets called if the parser finds out there's another package to pull 
 
 This module should not validate all our options, only those of which have a path they need to resolve to. In the future, this will be moved to the transformations folder, as it's more of a custom functionality, than a general one. It should also be renamed to `ValidateOptionPaths`, outside the parser.
 
----------
+</hr>
 
 ### WebpackOptionValidation
 
@@ -138,7 +139,7 @@ This module should not validate all our options, only those of which have a path
 
 It will throw an error if something is wrong with our generated configuration file. Useful for making sure our created webpack configuration file is indeed valid.
 
--------
+</hr>
 
 ## Webpack-Addons
 
