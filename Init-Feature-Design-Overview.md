@@ -98,7 +98,7 @@ Checks if a given package is prefixed right and in the correct format. If everyt
 ###### - Circular: `true`
 --------
 
-The parser is our overhead module for handling an addon. It makes sure to exit when we've recursed through all the packages and it will then output a webpack configuration file after the recursion is done. Along with this, `inquirer-prompt.js` is circular. It's circular because we need to add the questions to our scaffolding application gradually. This is not optimal, as the parser is rerun until there's no more questions to be asked. If we supply the parser with `opts`, it will return a webpack configuration after the inquirer instance is done. If there's no options supplied, we assume we need to resolve another package. Multiple packages are not yet supported, look at the end of the page for more information about that. 
+The parser is our overhead module for handling an addon. It makes sure to exit when we've recursed through all the packages and it will then output a webpack configuration file after the recursion is done. Along with this, `inquirer-prompt.js` is circular. On paper, it isn't circular at all, but in the word circular, we're meaning that parser will rerun `x` number of times(as recursion) before finishing. It's circular because we need to add the questions to our scaffolding application gradually. This is not optimal, as the parser is rerun until there's no more questions to be asked. If we supply the parser with `opts`, it will return a webpack configuration after the inquirer instance is done. If there's no options supplied, we assume we need to resolve another package. Multiple packages are not yet supported, look at the end of the page for more information about that. 
 
 </hr>
 
