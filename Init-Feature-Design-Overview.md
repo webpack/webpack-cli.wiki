@@ -131,7 +131,7 @@ This module should not validate all our options, only those of which have a path
 
 --------
 ###### - Location: `lib/parser/utils`
-###### - Architecture Integration: `<Parser>`
+###### - Architecture Integration: `<Configuration Validation>`
 ###### - Behaviour: `Shared`
 ###### - Circular: `false`
 --------
