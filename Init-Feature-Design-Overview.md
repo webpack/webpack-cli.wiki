@@ -150,14 +150,14 @@ It will throw an error if something is wrong with our generated configuration fi
 ###### - Circular: `false`
 --------
 
-Webpack-Addons is the utility suite for creating an addon. At the end of this page you can get involved in how it should look and what we should support. Right now we are only giving users two options:
+Webpack-Addons is the utility suite for creating an addon. At the end of this page you can get involved around how it should be designed and what we should support in userland. Right now we are only giving users two options:
 
 * config
   - `<Object>`
 * Inquirer
  - `<Array>`
 
-The config prop, must match the inquirer type, in order for us to know how to use it in our AST rules. For now this is pretty strict, but we are planning to evolve the pattern.
+The config prop, must match the inquirer type, in order for us to know how to use it in our AST rules. For now this is pretty strict, but we are planning to evolve the pattern. If you create a npm package that is prefixed with `webpack-addons` that exports those, you're basically set. 
 
 </hr>
 
@@ -171,7 +171,13 @@ The config prop, must match the inquirer type, in order for us to know how to us
 --------
 
 We are still planning on how to roll an `addon` out and that is why we aren't promoting any "best practise" cases just yet. You can however try the feature by downloading or cloning the source code for the CLI and do:
-`webpack-cli --init webpack-addons-ylvis`
+`webpack-cli --init webpack-addons-ylvis` 
+
+Right now, we have disabled all other options other than entry and output(we add these by default). You can however, get the question prompted. 
+
+####Example
+
+[![Skjermbilde 2017-03-05 kl. 16.49.43.png](https://s17.postimg.org/tp01ttpu7/Skjermbilde_2017_03_05_kl_16_49_43.png)](https://postimg.org/image/kh7td4irv/)
 
 </hr>
 
