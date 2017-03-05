@@ -143,12 +143,36 @@ It will throw an error if something is wrong with our generated configuration fi
 
 ## Webpack-Addons
 
-- TODO
+--------
+###### - Location: `N/A`
+###### - Architecture Integration: `<Utility Suite>`
+###### - Behaviour: `With Package`
+###### - Circular: `false`
+--------
+
+Webpack-Addons is the utility suite for creating an addon. At the end of this page you can get involved in how it should look and what we should support. Right now we are only giving users two options:
+
+* config
+  - `<Object>`
+* Inquirer
+ - `<Array>`
+
+The config prop, must match the inquirer type, in order for us to know how to use it in our AST rules. For now this is pretty strict, but we are planning to evolve the pattern.
+
 </hr>
 
 ## Webpack-Addons-Package
 
-- TODO
+--------
+###### - Location: `N/A`
+###### - Architecture Integration: `<External Dependency>`
+###### - Behaviour: `With Package`
+###### - Circular: `false`
+--------
+
+We are still planning on how to roll an `addon` out and that is why we aren't promoting any "best practise" cases just yet. You can however try the feature by downloading or cloning the source code for the CLI and do:
+`webpack-cli --init webpack-addons-ylvis`
+
 </hr>
 
 ## Future
