@@ -34,7 +34,7 @@ The main intent for the `init` feature is to allow authors to create flexible we
 --------
 ###### - Location: `lib/initalize.js`
 ###### - Architecture Integration: In-between `webpack-init` & `<Parser|PackageValidation>`
-###### - Behaviour: **Shared**
+###### - Behaviour: `Shared`
 ###### - Circular: `false`
 --------
 This module is our starting point where we decide if we should reuse the parser multiple times or not. If the user doesn't provide packages supplied as arguments*, it will assume there is no packages. 
