@@ -49,9 +49,13 @@ After running this module, we either run the parser module, or run the parser fo
 
 </hr>
 
-*`webpack-cli --init webpack-addons-ylvis`
+_*webpack-cli --init webpack-addons-ylvis_
 
-The great thing about this approach, is that `webpackOptions` gets gradually populated for each package, and that we have a compact source code, that is both flexible, and effective. Below is the advantages and disadvantages we get, regards to how we chose to design the scaffolding system. 
+---------
+
+> Note: This section is not relative to `Initialize` directly, but the architecture overview.
+
+The great thing about this approach, is that `webpackOptions` gets gradually populated for each package, and that we have a compact source code, that is both flexible, and effective. Below is the advantages and disadvantages we get, regards to how we chose to design the scaffolding system.
 
 #### Pros
  * Flexible
@@ -69,6 +73,8 @@ The great thing about this approach, is that `webpackOptions` gets gradually pop
  * Recursive
    - Initiating with multiple `addons` is slow
    - Unneeded work is done by the parser
+
+---------
 
 ### npmPackagesExists
 
