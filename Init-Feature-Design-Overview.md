@@ -31,8 +31,44 @@ The main intent for the `init` feature is to allow authors to create flexible we
 ###### This is the the overview of the `init` feature, divided into what it roughly looks like. We will now go into how each major component is built up.
 
 ### Initialize
+--------
+###### - Location: `lib/initalize.js`
+###### - Architecture Integration: In-between `webpack-init` & `<Parser|PackageValidation>`
+###### - Behaviour: **Shared**
+###### - Circular: `false`
+--------
+This module is our starting point where we decide if we should reuse the parser multiple times or not. If the user doesn't provide packages supplied as arguments*, it will assume there is no packages. 
 
-This module is under `lib/initialize.js`. It's our starting module. The module reads of if we should only go for a basic prompt with our predefined Inquirer questions, or go to a package and find the questions there. If it doesn't find any packages supplied as arguments, such as `webpack-cli --init webpack-addons-ylvis`, it will assume there is packages and run the parser module after validating the packages. 
+If there's packages to find, it will find one or more `addons` and pull the questions out from the addon. If the user doesn't specify an addon, we will only provide a basic prompt with our predefined `Inquirer questions`.
+
+After running this module, we either run the parser module, or run the parser for each given package, after we've validated and installed the package. The parser will rerun as many times as it needs to build up an `Inquirer prompt`. When the user has answers the respective questions, we are building up a `webpackOptions` object based on the prompted questions, that will be used for `AST Transformations`, that later turns into a `webpack config`. 
+
+</hr>
+
+>There's two choices we are making in this module. Should we provide a basic webpack configuration file, or should we scaffold?
+
+</hr>
+
+*`webpack-cli --init webpack-addons-ylvis`
+
+The great thing about this approach, is that `webpackOptions` gets gradually populated for each package, and that we have a compact source code, that is both flexible, and effective. Below is the advantages and disadvantages we get, regards to how we chose to design the scaffolding system. 
+
+#### Pros
+ * Flexible
+   - How we choose to scaffold is dynamic
+ * Generalistic and broad
+    - Allows us to cover both multiple `addons`, and a single `addon`
+ * Circular
+   - Catches errors for an `addon` quicker
+   - Reusable for building up an `webpackOptions` and the `Inquirer-Prompt`
+
+#### Cons
+ 
+ * Circular
+   - Errors are verbose and may be deep down the stack
+ * Recursive
+   - Initiating with multiple `addons` is slow
+   - Unneeded work is done by the parser
 
 ### npmPackagesExists
 
