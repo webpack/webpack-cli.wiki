@@ -1,1 +1,1 @@
-<a href="https://github.com/webpack/webpack-cli/blob/master/CONTRIBUTING.md"><img src="https://s4.postimg.org/yg1ijz1f1/footer.png"></img></a>
+<a href="https://github.com/webpack/webpack-cli/blob/master/CONTRIBUTING.md"><img src="https://s4.postimg.org/yg1ijz1f1/footer.png" width="1520"></img></a>
