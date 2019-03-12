@@ -4,7 +4,10 @@ To be more transparent and share the current state with the community, we are st
 
 ### 12.03.2019
 
-Next Meeting.
+- Topics:
+  - Webpack-cli UI (onboarding GSoC interested people).
+  - https://github.com/webpack/webpack-cli/pull/685 update on this PR.
+  - (optional) other stuff.
 
 ### 26.02.2019
 
