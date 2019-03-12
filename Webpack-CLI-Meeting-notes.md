@@ -6,8 +6,11 @@ To be more transparent and share the current state with the community, we are st
 
 - Topics:
   - Webpack-cli UI (onboarding GSoC interested people).
-  - https://github.com/webpack/webpack-cli/pull/685 update on this PR.
-  - (optional) other stuff.
+  => We continued our discussion from here https://twitter.com/FokusMan/status/1105528977253416960 to understand what we need (we need a proper Design / a Designer still) and what approach makes sense for setting up a proper webpack configuration. There are two options: a) do it similiar to https://dotconfig.xyz/ or b) provide the same questionnaire like the cli is using. During our discussion, a proposal was to move with b) the same questionnaire, create a first rough UI and start asking for feedback. There were many more ideas but at this stage, we still need to really get feedback from developers (our users) to see what the need is and if it is similiar to VueJS CLI GUI. Might be worth also pinging them, once we have a prototype.
+  - https://github.com/webpack/webpack-cli/pull/756 update on this PR.
+  => State: Rishab is waiting for another contributor. Ferit will check with him and see if we can merge that one.
+  - We discussed that there are many things documented on different places but there is a lack of an organized overview, where is what? and what is still missing. 
+  => Ferit and others will try to start this. 
 
 ### 26.02.2019
 
