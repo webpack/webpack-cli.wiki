@@ -2,6 +2,20 @@
 
 To be more transparent and share the current state with the community, we are starting bi-weekly CLI Meetings, Recording them via Hangouts on Air and will share some notes about the meeting.
 
+### 26.03.2019
+
+#### Topics:
+
+- State of Webpack-CLI UI
+- State of Docs:
+  - Especially Scaffolding (https://github.com/webpack/webpack.js.org/pull/2894, https://github.com/webpack/webpack-cli/issues/799, https://github.com/webpack/webpack-cli/issues/802)
+- State of Webpack-CLI (Even):
+  -
+- Others (TBD)
+
+
+
+
 ### 12.03.2019
 
 - Topics:
