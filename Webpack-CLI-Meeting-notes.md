@@ -2,7 +2,7 @@
 
 To be more transparent and share the current state with the community, we are starting bi-weekly CLI Meetings, Recording them via Hangouts on Air and will share some notes about the meeting.
 
-### 26.03.2019
+### 28.03.2019
 
 #### Topics:
 
