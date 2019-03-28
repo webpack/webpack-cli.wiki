@@ -7,10 +7,9 @@ To be more transparent and share the current state with the community, we are st
 #### Topics:
 
 - State of Webpack-CLI UI
+- State of Webpack-CLI
 - State of Docs:
-  - Especially Scaffolding (https://github.com/webpack/webpack.js.org/pull/2894, https://github.com/webpack/webpack-cli/issues/799, https://github.com/webpack/webpack-cli/issues/802)
-- State of Webpack-CLI (Even):
-  -
+  - Especially Scaffolding _https://github.com/webpack/webpack.js.org/pull/2894, https://github.com/webpack/webpack-cli/issues/799, https://github.com/webpack/webpack-cli/issues/802_
 - Others (TBD)
 
 
