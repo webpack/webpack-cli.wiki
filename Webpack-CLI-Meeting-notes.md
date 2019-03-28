@@ -7,10 +7,19 @@ To be more transparent and share the current state with the community, we are st
 #### Topics:
 
 - State of Webpack-CLI UI
+  - We should be careful in doing duplicate work and use more existing  -> Scaffold is providing many features. The cli backend should use scaffold and provide it to the Frontend
+  - Recommended Server Framework Expressjs as webpack-dev-middleware has already .
+  - 
 - State of Webpack-CLI
+  - `next` branch exists for working on future topics (refactoring topic), great to start with for GSoC attendees, interested people.
+  - Even will create a couple of Issues to fix certain existing issues.
+  - Action: Label GSoC related issues, so that it is easier to start working on tasks / issues.
 - State of Docs:
   - Especially Scaffolding _https://github.com/webpack/webpack.js.org/pull/2894, https://github.com/webpack/webpack-cli/issues/799, https://github.com/webpack/webpack-cli/issues/802_
-- Others (TBD)
+  - Tutorial Ideas: Webpack-scaffold with Babel, PWA, Expressjs, etc. showing how to create them.
+- Others (TBD):
+  - GSoC Questions (watch Youtube Video).
+  
 
 
 
