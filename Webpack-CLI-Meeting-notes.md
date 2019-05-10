@@ -2,6 +2,20 @@
 
 To be more transparent and share the current state with the community, we are starting bi-weekly CLI Meetings, Recording them via Hangouts on Air and will share some notes about the meeting.
 
+
+### 10.05.2019
+
+Youtube: [Livestream Recording](https://www.youtube.com/watch?v=xJ5mTHeOrHU&feature=youtu.be)
+
+- Output Reporter (ReporterPlugin) Idea (Devid)
+- Webpack CLI GUI:
+-> This is a bigger project and putting that inside the cli core would only create a big code base to maintain.
+-> We should start more on another repo from interested developers and move on with that.
+-> Yet we have great designs and we need to discuss and come up with a some smaller chunks people can work sharedly and not one person on the full project.
+- Preparing an Issue with a List of things to migrate docs to webpack.js.org 
+-> Waiting for the new changes of the webpack-cli.
+- Follow-Up on the Pull-Request (Ferit)
+
 ### 28.03.2019
 
 #### Topics:
